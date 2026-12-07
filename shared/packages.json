@@ -1,0 +1,395 @@
+{
+  "business": {
+    "name": "BHATKANTI TOURS NAGPUR",
+    "tagline": "Explore More. Travel Better. Create Memories Forever.",
+    "location": "Nagpur, Maharashtra, India",
+    "email": "bhatkantitoursnagpur@gmail.com",
+    "whatsappNumber": "+91 9021463880",
+    "whatsappDigits": "919021463880",
+    "defaultWhatsappMessage": "Hello Bhatkanti Tours Nagpur! I am interested in your tour packages. Please share package details and prices.",
+    "social": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "youtube": "https://youtube.com"
+    }
+  },
+  "destinations": [
+    {
+      "id": "pachmarhi",
+      "name": "Pachmarhi",
+      "subtitle": "Queen of Satpura",
+      "description": "Misty waterfalls, ancient caves, lush forest trails, and panoramic sunset viewpoints nestled in Madhya Pradesh's Satpura ranges.",
+      "image": "/images/dest-pachmarhi.jpg",
+      "fallbackImage": "/images/fallback-pachmarhi.svg",
+      "bestTime": "October to June",
+      "highlights": ["Bee Falls", "Dhoopgarh Sunset", "Pandava Caves", "Jata Shankar"]
+    },
+    {
+      "id": "himachal",
+      "name": "Himachal Pradesh",
+      "subtitle": "Land of Snow & Pine Valleys",
+      "description": "Snow-dusted Himalayan peaks, pine-scented hill towns, thrilling mountain passes, and romantic valleys across Shimla, Manali, and Dharamshala.",
+      "image": "/images/dest-himachal.jpg",
+      "fallbackImage": "/images/fallback-himachal.svg",
+      "bestTime": "March to June & October to February",
+      "highlights": ["Shimla & Kufri", "Solang Valley", "Manali", "Dharamshala & Dalhousie"]
+    },
+    {
+      "id": "kashmir",
+      "name": "Kashmir",
+      "subtitle": "Paradise on Earth",
+      "description": "Tranquil Shikara rides on Dal Lake, blooming Mughal gardens, alpine meadows of Gulmarg & Sonamarg, and cozy houseboat stays.",
+      "image": "/images/dest-kashmir.jpg",
+      "fallbackImage": "/images/fallback-kashmir.svg",
+      "bestTime": "March to October & Winter Snow (Dec–Feb)",
+      "highlights": ["Dal Lake", "Gulmarg Gondola", "Pahalgam Valley", "Sonamarg Glaciers"]
+    },
+    {
+      "id": "konkan",
+      "name": "Konkan",
+      "subtitle": "Golden Coast & Emerald Palms",
+      "description": "Pristine Arabian Sea beaches, sacred coastal temples, scenic coastal drives, and serene getaways across Ganpatipule, Tarkarli, and Dapoli.",
+      "image": "/images/dest-konkan.jpg",
+      "fallbackImage": "/images/fallback-konkan.svg",
+      "bestTime": "October to May",
+      "highlights": ["Ganpatipule", "Tarkarli & Devbagh", "Dapoli Coast", "Ratnagiri"]
+    }
+  ],
+  "packages": [
+    {
+      "id": "pachmarhi-weekend-escape",
+      "destinationId": "pachmarhi",
+      "destination": "Pachmarhi",
+      "name": "Pachmarhi Weekend Escape",
+      "duration": "2 Nights / 3 Days",
+      "attractions": ["Bee Falls", "Jata Shankar Cave", "Pandava Caves"],
+      "suitableFor": "Families and couples",
+      "travellerTags": ["Family Tour", "Couple Tour"],
+      "image": "/images/pkg-pachmarhi-1.jpg",
+      "fallbackImage": "/images/fallback-pachmarhi.svg",
+      "summary": "A refreshing short getaway from Nagpur to Pachmarhi's iconic waterfalls, sacred caves, and scenic Satpura viewpoints.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Pachmarhi & Pandava Caves", "details": "Depart from Nagpur / Pipariya, check into hotel, visit the historic Pandava Caves and evening lakeside walk." },
+        { "day": "Day 2", "title": "Bee Falls & Jata Shankar Cave", "details": "Full-day Satpura sightseeing covering cascading Bee Falls, Jata Shankar natural rock shrine, and sunset viewpoint." },
+        { "day": "Day 3", "title": "Leisure Morning & Return Journey", "details": "Morning local market visit, checkout, and comfortable return transfer." }
+      ]
+    },
+    {
+      "id": "pachmarhi-nature-explorer",
+      "destinationId": "pachmarhi",
+      "destination": "Pachmarhi",
+      "name": "Pachmarhi Nature Explorer",
+      "duration": "3 Nights / 4 Days",
+      "attractions": ["Dhoopgarh", "Handi Khoh", "Apsara Vihar"],
+      "suitableFor": "Nature lovers",
+      "travellerTags": ["Family Tour", "Friends Group", "Customized Tour"],
+      "image": "/images/pkg-pachmarhi-2.jpg",
+      "fallbackImage": "/images/fallback-pachmarhi.svg",
+      "summary": "Immerse yourself in Satpura's serene forests, dramatic deep gorges, crystal-clear natural pools, and the highest sunset point at Dhoopgarh.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival & Forest Orientation", "details": "Arrive in Pachmarhi, hotel check-in, and relaxed evening stroll amid pine and sal forests." },
+        { "day": "Day 2", "title": "Handi Khoh & Apsara Vihar", "details": "Explore the dramatic Handi Khoh canyon, refreshing Apsara Vihar pools, and Silver Fall viewpoint." },
+        { "day": "Day 3", "title": "Dhoopgarh Golden Sunset", "details": "Visit Priyadarshini Point and ascend to Dhoopgarh, the highest peak of the Satpura range, for a memorable sunset." },
+        { "day": "Day 4", "title": "Departure", "details": "Morning breakfast, hotel checkout, and return journey." }
+      ]
+    },
+    {
+      "id": "pachmarhi-adventure-holiday",
+      "destinationId": "pachmarhi",
+      "destination": "Pachmarhi",
+      "name": "Pachmarhi Adventure Holiday",
+      "duration": "3 Nights / 4 Days",
+      "attractions": ["Waterfalls", "Viewpoints", "Nature Trails"],
+      "suitableFor": "Adventure lovers",
+      "travellerTags": ["Friends Group", "Customized Tour"],
+      "image": "/images/pkg-pachmarhi-3.jpg",
+      "fallbackImage": "/images/fallback-pachmarhi.svg",
+      "summary": "Designed for active travellers seeking scenic waterfall treks, cliffside panoramas, and refreshing Satpura forest trails.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival & Trail Briefing", "details": "Arrival, check-in, and sunset walk to Rajendra Giri viewpoint." },
+        { "day": "Day 2", "title": "Waterfall & Gorge Exploration", "details": "Guided excursion to Bee Falls, Duchess Fall trail viewpoints, and forest valleys." },
+        { "day": "Day 3", "title": "Chauragarh / Satpura Viewpoints", "details": "Early morning ridge exploration, scenic nature trails, and panoramic valley vistas." },
+        { "day": "Day 4", "title": "Checkout & Return", "details": "Leisure morning and return transfer with memories." }
+      ]
+    },
+    {
+      "id": "pachmarhi-family-vacation",
+      "destinationId": "pachmarhi",
+      "destination": "Pachmarhi",
+      "name": "Pachmarhi Family Vacation",
+      "duration": "4 Nights / 5 Days",
+      "attractions": ["Major sightseeing locations", "Relaxing family activities"],
+      "suitableFor": "Families and groups",
+      "travellerTags": ["Family Tour", "Friends Group", "Corporate Tour"],
+      "image": "/images/pkg-pachmarhi-4.jpg",
+      "fallbackImage": "/images/fallback-pachmarhi.svg",
+      "summary": "A relaxed, comfortable family-paced itinerary covering all key Pachmarhi sights with ample leisure time for every age group.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival & Leisure Check-in", "details": "Warm welcome, hotel check-in, and relaxed evening at Pachmarhi lake." },
+        { "day": "Day 2", "title": "Caves & Heritage Circuit", "details": "Comfortable sightseeing to Pandava Caves, Jata Shankar, and Gupt Mahadev." },
+        { "day": "Day 3", "title": "Waterfalls & Sunset Ridge", "details": "Visit Bee Falls, Reechgarh, and Dhoopgarh sunset point." },
+        { "day": "Day 4", "title": "Family Leisure & Local Sightseeing", "details": "Relaxing morning, Handi Khoh, local handicrafts shopping, and family dinner." },
+        { "day": "Day 5", "title": "Return Home", "details": "Breakfast, checkout, and smooth departure." }
+      ]
+    },
+    {
+      "id": "shimla-manali-delight",
+      "destinationId": "himachal",
+      "destination": "Himachal Pradesh",
+      "name": "Shimla Manali Delight",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Shimla", "Kufri", "Manali", "Solang Valley"],
+      "suitableFor": "Families and couples",
+      "travellerTags": ["Family Tour", "Couple Tour"],
+      "image": "/images/pkg-himachal-1.jpg",
+      "fallbackImage": "/images/fallback-himachal.svg",
+      "summary": "Experience Himachal's two iconic hill stations in one seamless journey—colonial charm in Shimla, snow vistas in Kufri, and alpine adventure in Manali & Solang.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival & Transfer to Shimla", "details": "Arrive at Chandigarh/Delhi pickup point and scenic hill drive to Shimla. Evening stroll on Mall Road." },
+        { "day": "Day 2", "title": "Kufri & Shimla Sightseeing", "details": "Excursion to Kufri snow/valley viewpoints, Jakhoo Hill, and The Ridge." },
+        { "day": "Day 3", "title": "Scenic Drive to Manali", "details": "Drive through Kullu Valley and Beas River vistas to reach Manali; evening hotel check-in." },
+        { "day": "Day 4", "title": "Solang Valley Excursion", "details": "Full-day visit to Solang Valley's panoramic mountain slopes and optional adventure activities." },
+        { "day": "Day 5", "title": "Manali Local Sightseeing", "details": "Visit Hadimba Devi Temple, Vashisht Hot Springs, Tibetan Monastery, and Mall Road." },
+        { "day": "Day 6", "title": "Departure", "details": "Breakfast and return transfer for onward journey." }
+      ]
+    },
+    {
+      "id": "manali-adventure-tour",
+      "destinationId": "himachal",
+      "destination": "Himachal Pradesh",
+      "name": "Manali Adventure Tour",
+      "duration": "4 Nights / 5 Days",
+      "attractions": ["Solang Valley", "Mountain Viewpoints", "Adventure Activities"],
+      "suitableFor": "Adventure lovers",
+      "travellerTags": ["Friends Group", "Customized Tour"],
+      "image": "/images/pkg-himachal-2.jpg",
+      "fallbackImage": "/images/fallback-himachal.svg",
+      "summary": "Action-packed Himalayan escape centered around Manali's high-altitude viewpoints, Solang Valley thrills, and river valley exploration.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Manali", "details": "Arrive in Manali, check in, and explore Old Manali cafes & riverside trails." },
+        { "day": "Day 2", "title": "Solang Valley Adventure Day", "details": "Head to Solang Valley for ropeway, mountain views, and optional seasonal adventure sports." },
+        { "day": "Day 3", "title": "Mountain Passes & Viewpoints", "details": "Scenic drive toward high-altitude viewpoints (subject to weather/road access) and Atal Tunnel corridor." },
+        { "day": "Day 4", "title": "Kullu Valley & Local Sights", "details": "Visit Hadimba Temple, Jogini Waterfall trail, and Kullu valley viewpoints." },
+        { "day": "Day 5", "title": "Return Transfer", "details": "Morning breakfast, checkout, and departure." }
+      ]
+    },
+    {
+      "id": "himachal-honeymoon-special",
+      "destinationId": "himachal",
+      "destination": "Himachal Pradesh",
+      "name": "Himachal Honeymoon Special",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Manali", "Scenic Mountain Views", "Romantic Experiences"],
+      "suitableFor": "Couples",
+      "travellerTags": ["Honeymoon", "Couple Tour"],
+      "image": "/images/pkg-himachal-3.jpg",
+      "fallbackImage": "/images/fallback-himachal.svg",
+      "summary": "A thoughtfully paced romantic retreat amidst misty cedar forests, cozy mountain stays, and breathtaking Himalayan views.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival & Romantic Welcome", "details": "Scenic arrival in Himachal, check into mountain-view stay, and relaxed evening together." },
+        { "day": "Day 2", "title": "Manali Serenity & Cafes", "details": "Visit Hadimba Temple, Van Vihar cedar grove, and peaceful riverside cafes in Old Manali." },
+        { "day": "Day 3", "title": "Solang Valley Snow Vistas", "details": "Private excursion to Solang Valley with panoramic mountain backdrops." },
+        { "day": "Day 4", "title": "Naggar Castle & Valley Views", "details": "Explore heritage Naggar Castle, Roerich Art Gallery, and quiet Himalayan orchards." },
+        { "day": "Day 5", "title": "Leisure & Shopping", "details": "Relaxed morning at leisure followed by Mall Road souvenir shopping." },
+        { "day": "Day 6", "title": "Departure", "details": "Morning checkout and comfortable return transfer." }
+      ]
+    },
+    {
+      "id": "dharamshala-dalhousie-tour",
+      "destinationId": "himachal",
+      "destination": "Himachal Pradesh",
+      "name": "Dharamshala Dalhousie Tour",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Dharamshala", "McLeod Ganj", "Dalhousie"],
+      "suitableFor": "Families and nature lovers",
+      "travellerTags": ["Family Tour", "Customized Tour"],
+      "image": "/images/pkg-himachal-4.jpg",
+      "fallbackImage": "/images/fallback-himachal.svg",
+      "summary": "Discover Kangra Valley's peaceful monasteries in McLeod Ganj, snow-clad Dhauladhar views in Dharamshala, and pine meadows of Dalhousie & Khajjiar.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Dharamshala", "details": "Pickup and transfer to Dharamshala; evening view of the Dhauladhar range." },
+        { "day": "Day 2", "title": "McLeod Ganj & Bhagsu Falls", "details": "Visit Dalai Lama Temple Complex, Bhagsu Waterfall, Naddi Sunset Point, and St. John Church." },
+        { "day": "Day 3", "title": "Transfer to Dalhousie", "details": "Scenic drive from Dharamshala to colonial hill town Dalhousie; evening walk at Gandhi Chowk." },
+        { "day": "Day 4", "title": "Khajjiar Mini Switzerland", "details": "Day excursion to lush Khajjiar meadows, Kalatop sanctuary viewpoints, and Panchpula." },
+        { "day": "Day 5", "title": "Dalhousie Leisure", "details": "Enjoy relaxed mountain views, Subhash Baoli, and local market exploration." },
+        { "day": "Day 6", "title": "Return Journey", "details": "Checkout and comfortable return transfer." }
+      ]
+    },
+    {
+      "id": "kashmir-paradise-tour",
+      "destinationId": "kashmir",
+      "destination": "Kashmir",
+      "name": "Kashmir Paradise Tour",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Srinagar", "Dal Lake", "Mughal Gardens"],
+      "suitableFor": "Families and couples",
+      "travellerTags": ["Family Tour", "Couple Tour"],
+      "image": "/images/pkg-kashmir-1.jpg",
+      "fallbackImage": "/images/fallback-kashmir.svg",
+      "summary": "Classic Kashmir experience featuring serene Dal Lake Shikara rides, historic Mughal Gardens, and picturesque day excursions from Srinagar.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Srinagar & Dal Lake", "details": "Airport pickup, hotel/houseboat check-in, and relaxing evening Shikara ride on Dal Lake." },
+        { "day": "Day 2", "title": "Mughal Gardens Tour", "details": "Visit Nishat Bagh, Shalimar Bagh, Chashme Shahi, and Shankaracharya Temple." },
+        { "day": "Day 3", "title": "Day Excursion to Gulmarg", "details": "Scenic day trip to Gulmarg's green meadows and snow-capped mountain backdrop." },
+        { "day": "Day 4", "title": "Day Excursion to Pahalgam", "details": "Drive along Lidder River and saffron fields to explore Pahalgam valley." },
+        { "day": "Day 5", "title": "Srinagar Local Heritage & Markets", "details": "Explore Old Srinagar crafts, Kashmiri dry fruits, and lakeside leisure." },
+        { "day": "Day 6", "title": "Airport Departure", "details": "Breakfast and drop-off at Srinagar Airport." }
+      ]
+    },
+    {
+      "id": "kashmir-gulmarg-special",
+      "destinationId": "kashmir",
+      "destination": "Kashmir",
+      "name": "Kashmir Gulmarg Special",
+      "duration": "4 Nights / 5 Days",
+      "attractions": ["Srinagar", "Gulmarg", "Mountain Sightseeing"],
+      "suitableFor": "Nature lovers",
+      "travellerTags": ["Family Tour", "Friends Group", "Customized Tour"],
+      "image": "/images/pkg-kashmir-2.jpg",
+      "fallbackImage": "/images/fallback-kashmir.svg",
+      "summary": "Focused mountain retreat combining Srinagar's lakeside serenity with overnight stays and alpine views in scenic Gulmarg.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Srinagar Arrival", "details": "Arrive in Srinagar, check in, and enjoy evening Dal Lake views." },
+        { "day": "Day 2", "title": "Srinagar to Gulmarg", "details": "Transfer through Tangmarg pine forests to Gulmarg meadow; evening mountain views." },
+        { "day": "Day 3", "title": "Gulmarg Alpine Sightseeing", "details": "Explore Apharwat views (optional Gondola ride subject to ticket availability) and scenic meadow walks." },
+        { "day": "Day 4", "title": "Return to Srinagar & Gardens", "details": "Drive back to Srinagar, visit Mughal Gardens and Shikara sunset." },
+        { "day": "Day 5", "title": "Departure", "details": "Airport transfer with unforgettable Kashmir memories." }
+      ]
+    },
+    {
+      "id": "kashmir-honeymoon-package",
+      "destinationId": "kashmir",
+      "destination": "Kashmir",
+      "name": "Kashmir Honeymoon Package",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Srinagar", "Houseboat Stay", "Pahalgam", "Scenic Views"],
+      "suitableFor": "Couples",
+      "travellerTags": ["Honeymoon", "Couple Tour"],
+      "image": "/images/pkg-kashmir-3.jpg",
+      "fallbackImage": "/images/fallback-kashmir.svg",
+      "summary": "An enchanting honeymoon crafted around a traditional Dal Lake houseboat stay, romantic Shikara sunsets, and the pine valleys of Pahalgam.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Srinagar Welcome & Houseboat", "details": "Arrive in Srinagar and check into a traditional wooden houseboat on Dal Lake with sunset Shikara cruise." },
+        { "day": "Day 2", "title": "Mughal Gardens & Boulevard", "details": "Visit Nishat & Shalimar Gardens and enjoy a relaxed lakeside evening." },
+        { "day": "Day 3", "title": "Transfer to Pahalgam", "details": "Drive past Pampore saffron fields to the Valley of Shepherds—Pahalgam." },
+        { "day": "Day 4", "title": "Pahalgam Valleys", "details": "Explore Betaab Valley and Aru Valley views along the crystal-clear Lidder River." },
+        { "day": "Day 5", "title": "Srinagar Leisure & Gulmarg Day Trip", "details": "Optional scenic excursion or cozy shopping for Pashmina & Kashmiri crafts." },
+        { "day": "Day 6", "title": "Departure", "details": "Breakfast and Srinagar airport drop-off." }
+      ]
+    },
+    {
+      "id": "kashmir-grand-tour",
+      "destinationId": "kashmir",
+      "destination": "Kashmir",
+      "name": "Kashmir Grand Tour",
+      "duration": "6 Nights / 7 Days",
+      "attractions": ["Srinagar", "Gulmarg", "Pahalgam", "Sonamarg"],
+      "suitableFor": "Families and groups",
+      "travellerTags": ["Family Tour", "Friends Group", "Corporate Tour"],
+      "image": "/images/pkg-kashmir-4.jpg",
+      "fallbackImage": "/images/fallback-kashmir.svg",
+      "summary": "The complete Kashmir circuit covering every iconic valley—Srinagar, Gulmarg, Pahalgam, and Sonamarg—in one unforgettable week.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Srinagar", "details": "Airport arrival, check-in, and serene Dal Lake Shikara experience." },
+        { "day": "Day 2", "title": "Sonamarg Meadow of Gold", "details": "Full-day excursion to Sonamarg's Sindh River valleys and Thajiwas glacier vistas." },
+        { "day": "Day 3", "title": "Gulmarg Alpine Excursion", "details": "Visit Gulmarg's snow peaks, golf course vistas, and alpine meadows." },
+        { "day": "Day 4", "title": "Transfer to Pahalgam", "details": "Scenic road journey to Pahalgam via Avantipura ruins and saffron fields." },
+        { "day": "Day 5", "title": "Pahalgam Sightseeing", "details": "Visit Aru Valley, Betaab Valley, and Chandanwari points (via local union cab as applicable)." },
+        { "day": "Day 6", "title": "Srinagar Heritage & Shopping", "details": "Return to Srinagar, visit Mughal Gardens and local handicraft markets." },
+        { "day": "Day 7", "title": "Airport Departure", "details": "Morning breakfast and airport drop." }
+      ]
+    },
+    {
+      "id": "konkan-beach-holiday",
+      "destinationId": "konkan",
+      "destination": "Konkan",
+      "name": "Konkan Beach Holiday",
+      "duration": "2 Nights / 3 Days",
+      "attractions": ["Ganpatipule", "Ratnagiri", "Beautiful Beaches"],
+      "suitableFor": "Families and couples",
+      "travellerTags": ["Family Tour", "Couple Tour"],
+      "image": "/images/pkg-konkan-1.jpg",
+      "fallbackImage": "/images/fallback-konkan.svg",
+      "summary": "A soulful coastal weekend covering the golden sands of Ganpatipule, revered Swayambhu Ganpati Temple, and Ratnagiri's scenic sea forts.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Ganpatipule", "details": "Arrive at Ratnagiri/Ganpatipule, check in, visit Ganpatipule Temple & enjoy beach sunset." },
+        { "day": "Day 2", "title": "Ratnagiri & Aare Ware Coast", "details": "Drive along the stunning Aare Ware coastal cliff road, visit Ratnadurg Fort and Thiba Point." },
+        { "day": "Day 3", "title": "Morning Beach Walk & Departure", "details": "Relaxing morning by the sea, local Konkan treats shopping, and return journey." }
+      ]
+    },
+    {
+      "id": "tarkarli-beach-adventure",
+      "destinationId": "konkan",
+      "destination": "Konkan",
+      "name": "Tarkarli Beach Adventure",
+      "duration": "3 Nights / 4 Days",
+      "attractions": ["Tarkarli Beach", "Devbagh", "Optional Water Activities"],
+      "suitableFor": "Adventure lovers",
+      "travellerTags": ["Friends Group", "Couple Tour", "Customized Tour"],
+      "image": "/images/pkg-konkan-2.jpg",
+      "fallbackImage": "/images/fallback-konkan.svg",
+      "summary": "Crystal-clear emerald waters of Tarkarli and Devbagh Sangam, historic Sindhudurg Fort, and optional coastal water sports.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Tarkarli", "details": "Check into coastal resort near Tarkarli Beach; evening walk on white-gold sands." },
+        { "day": "Day 2", "title": "Devbagh Sangam & Water Sports", "details": "Visit Devbagh beach confluence and enjoy optional water activities & dolphin spotting." },
+        { "day": "Day 3", "title": "Sindhudurg Sea Fort & Rock Garden", "details": "Morning boat ride to historic Sindhudurg Fort and Malvan Rock Garden sunset." },
+        { "day": "Day 4", "title": "Return Journey", "details": "Breakfast, Malvan cashew/kokum shopping, and departure." }
+      ]
+    },
+    {
+      "id": "dapoli-coastal-escape",
+      "destinationId": "konkan",
+      "destination": "Konkan",
+      "name": "Dapoli Coastal Escape",
+      "duration": "2 Nights / 3 Days",
+      "attractions": ["Dapoli Beaches", "Scenic Coastal Roads", "Nearby Attractions"],
+      "suitableFor": "Families",
+      "travellerTags": ["Family Tour", "Couple Tour"],
+      "image": "/images/pkg-konkan-3.jpg",
+      "fallbackImage": "/images/fallback-konkan.svg",
+      "summary": "Unwind in peaceful Dapoli—known as Mini Mahabaleshwar by the sea—featuring Murud, Ladghar, and Karde beaches with coastal forts.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Dapoli & Murud Beach", "details": "Check in and spend an unhurried sunset evening along serene Murud and Karde beaches." },
+        { "day": "Day 2", "title": "Suvarnadurg Fort & Ladghar Coast", "details": "Explore Harnai fish market/port, Suvarnadurg sea fort views, and red-sand Ladghar beach." },
+        { "day": "Day 3", "title": "Panhalekaji Caves / Temple & Departure", "details": "Morning coastal temple visit and comfortable return journey." }
+      ]
+    },
+    {
+      "id": "konkan-grand-coastal-tour",
+      "destinationId": "konkan",
+      "destination": "Konkan",
+      "name": "Konkan Grand Coastal Tour",
+      "duration": "5 Nights / 6 Days",
+      "attractions": ["Ganpatipule", "Ratnagiri", "Tarkarli", "Coastal Sightseeing"],
+      "suitableFor": "Groups and families",
+      "travellerTags": ["Family Tour", "Friends Group", "Corporate Tour"],
+      "image": "/images/pkg-konkan-4.jpg",
+      "fallbackImage": "/images/fallback-konkan.svg",
+      "summary": "The ultimate Konkan coastal road trip stretching from Ratnagiri and Ganpatipule down to Malvan, Tarkarli, and Devbagh.",
+      "inclusionsNote": "Accommodation, local transportation, and meal plans are customized and confirmed only upon booking confirmation.",
+      "sampleItinerary": [
+        { "day": "Day 1", "title": "Arrival in Ganpatipule", "details": "Arrival, check-in, and peaceful evening darshan & sunset at Ganpatipule beach." },
+        { "day": "Day 2", "title": "Aare Ware & Ratnagiri Sightseeing", "details": "Scenic coastal drive, Ratnadurg Fort, and Jaigad Lighthouse viewpoints." },
+        { "day": "Day 3", "title": "Drive to Tarkarli via Coastal Route", "details": "Picturesque Konkan highway drive south to Tarkarli; evening beach leisure." },
+        { "day": "Day 4", "title": "Tarkarli & Sindhudurg Fort", "details": "Visit Sindhudurg Fort, Rock Garden, and optional coastal water activities." },
+        { "day": "Day 5", "title": "Devbagh & Malvan Exploration", "details": "Devbagh Sangam excursion, backwaters, and authentic Konkan market visit." },
+        { "day": "Day 6", "title": "Departure", "details": "Morning breakfast and return transfer." }
+      ]
+    }
+  ]
+}
